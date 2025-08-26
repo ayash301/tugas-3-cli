@@ -1,0 +1,12 @@
+== Daftar Commit ==
+3229b14 Commit Ketiga: Tambah file CSS dasar
+3baf176 Commit Kedua: Tambah deskripsi portofolio di homepage
+8a08500 Commit Pertama: Tambah homepage awal
+
+== Jumlah File .html dan .css ==
+HTML: 1
+CSS: 1
+
+== Daftar File yang Dilacak Git ==
+css/style.css
+index.html
